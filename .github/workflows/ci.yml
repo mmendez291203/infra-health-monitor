@@ -54,5 +54,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/mariomendezzu/infra-health-monitor:latest
-            ghcr.io/mariomendezzu/infra-health-monitor:${{ github.sha }}
+            ghcr.io/mmendez291203/infra-health-monitor:latest
+            ghcr.io/mmendez291203/infra-health-monitor:${{ github.sha }}

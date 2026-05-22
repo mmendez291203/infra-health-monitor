@@ -47,8 +47,8 @@ on: push → test → build → push to ghcr.io
 ## Pull from GHCR
 
 ```bash
-docker pull ghcr.io/mariomendezzu/infra-health-monitor:latest
-docker run -p 8080:8080 ghcr.io/mariomendezzu/infra-health-monitor:latest
+docker pull ghcr.io/mmendez291203/infra-health-monitor:latest
+docker run -p 8080:8080 ghcr.io/mmendez291203/infra-health-monitor:latest
 ```
 
 ## Tech stack
